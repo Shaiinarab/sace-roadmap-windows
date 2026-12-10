@@ -2,7 +2,7 @@
 
 نقشه‌راه اکوسیستم مایکروسافت ویندوز در چارچوب Zand CE؛ از نصب و نگهداری ویندوز تا PowerShell، ابزارهای توسعه مایکروسافت (Visual Studio، .NET، Azure)، سرویس‌های Microsoft 365 و Entra ID، و بازی‌سازی با Unity روی ویندوز. این مسیر مکمل **Linux Roadmap** است: همان سؤال «ماشینت را بشناس»، این بار برای ماشینی که بیشتر سازمان‌ها و دانشگاه‌ها واقعاً از آن استفاده می‌کنند.
 
-**وب‌سایت:** https://shaiinarab.github.io/zand-ce-roadmap-windows/
+**وب‌سایت:** https://shaiinarab.github.io/sace-roadmap-windows/
 
 ## ایده مرکزی
 
@@ -15,8 +15,8 @@
 
 ## جایگاه در اکوسیستم Zand CE
 
-- [Linux Roadmap](https://shaiinarab.github.io/zand-ce-roadmap-linux/) — خواهر این مسیر؛ مقایسه صادقانه دو مدل مالکیت ماشین، و انتخاب آگاهانه ابزار برای هر کار.
-- [Bootcraft](https://shaiinarab.github.io/zand-ce-event-bootcraft/) — نصب و بوت در سطح سیستم روی هر دو خانواده سیستم‌عامل؛ از UEFI تا dual-boot امن.
+- [Linux Roadmap](https://shaiinarab.github.io/sace-roadmap-linux/) — خواهر این مسیر؛ مقایسه صادقانه دو مدل مالکیت ماشین، و انتخاب آگاهانه ابزار برای هر کار.
+- [Bootcraft](https://shaiinarab.github.io/sace-event-bootcraft/) — نصب و بوت در سطح سیستم روی هر دو خانواده سیستم‌عامل؛ از UEFI تا dual-boot امن.
 - مسیر بازی‌سازی هاب (Godot/Unity) — Unity روی ویندوز اکوسیستم پیش‌فرض این شاخه است.
 - مسیر نرم‌افزار هاب — .NET و C# به‌عنوان یک stack کامل از زبان تا ابر، در همین مسیر تمرین می‌شود.
 
@@ -99,4 +99,4 @@
 
 ## اتصال به اکوسیستم زند
 
-این مسیر مستقل و خودخوان است اما با نقشه‌های خواهر پیوند دارد: [Linux Roadmap](https://shaiinarab.github.io/zand-ce-roadmap-linux/) برای مدل مقابل مالکیت ماشین، [Bootcraft](https://shaiinarab.github.io/zand-ce-event-bootcraft/) برای نصب و بوت، [Networking Roadmap](https://shaiinarab.github.io/zand-ce-roadmap-networking/) برای شبکه، و هاب [Zand CE](https://shaiinarab.github.io/zand-ce-hub/) به‌عنوان نقطه ورود همه مسیرها. شاخه مالی [SACE](https://shaiinarab.github.io/zand-ce-hub/) (FinTech و وب۳) روی این زیرساخت سوار نمی‌شود؛ این دو مسیر سیستم، زیرساختِ مشترک هر مسیر دیگری‌اند.
+این مسیر مستقل و خودخوان است اما با نقشه‌های خواهر پیوند دارد: [Linux Roadmap](https://shaiinarab.github.io/sace-roadmap-linux/) برای مدل مقابل مالکیت ماشین، [Bootcraft](https://shaiinarab.github.io/sace-event-bootcraft/) برای نصب و بوت، [Networking Roadmap](https://shaiinarab.github.io/sace-roadmap-networking/) برای شبکه، و هاب [Zand CE](https://shaiinarab.github.io/sace-hub/) به‌عنوان نقطه ورود همه مسیرها. شاخه مالی [SACE](https://shaiinarab.github.io/sace-hub/) (FinTech و وب۳) روی این زیرساخت سوار نمی‌شود؛ این دو مسیر سیستم، زیرساختِ مشترک هر مسیر دیگری‌اند.
