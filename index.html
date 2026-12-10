@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0a1626">
+<meta name="description" content="نقشه‌راه اکوسیستم مایکروسافت ویندوز در Zand CE؛ از نصب و نگهداری تا PowerShell، شبکه ویندوز، .NET و Visual Studio، WSL2، هویت و سیاست سازمانی و اولین تجربه Azure.">
+<meta property="og:title" content="Microsoft Windows Ecosystem Roadmap | Zand CE Systems & Infrastructure">
+<meta property="og:description" content="ویندوز را هم بشناس؛ از نگهداری و PowerShell تا .NET، WSL2 و Azure. هر ابزار، مالک کار درست خودش.">
+<meta property="og:url" content="https://shaiinarab.github.io/zand-ce-roadmap-windows/">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://shaiinarab.github.io/zand-ce-roadmap-windows/">
+<title>Microsoft Windows Ecosystem Roadmap | Zand CE Systems & Infrastructure</title>
+<style>
+:root{color-scheme:dark;--bg:#0a1626;--panel:#10233c;--panel2:#162e4e;--line:#234266;--text:#e8f1fa;--muted:#93a9c4;--accent:#4db8e8;--radius:20px}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:radial-gradient(ellipse at 82% 0%,#123a5c 0,transparent 34rem),radial-gradient(ellipse at 8% 30%,#1c1440 0,transparent 30rem),var(--bg);color:var(--text);font-family:Vazirmatn,"Noto Sans Arabic",Tahoma,system-ui,sans-serif;line-height:1.9}
+a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 36px));margin:auto}
+.skip{position:absolute;top:-3rem;right:1rem;background:var(--accent);color:#04182b;padding:8px 14px;border-radius:8px;z-index:20}.skip:focus{top:12px}
+.top{border-bottom:1px solid var(--line);font-size:11px;color:var(--muted);padding:8px 18px;display:flex;justify-content:space-between;gap:12px}.top b{color:var(--accent);letter-spacing:.1em;direction:ltr}
+.header{position:sticky;top:0;z-index:10;background:#0a1626EF;backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav{min-height:68px;display:flex;align-items:center;justify-content:space-between;gap:16px}.brand{display:flex;align-items:center;gap:12px;font-weight:900;direction:ltr;letter-spacing:.08em}
+.mark{width:38px;height:38px;border:1px solid var(--accent);border-radius:11px;display:grid;place-items:center;color:var(--accent);font-size:20px}
+.brand small{display:block;color:var(--muted);font-size:10px;font-weight:500;letter-spacing:0;text-align:right}
+.navlinks{display:flex;gap:20px;color:#b9cfe4;font-size:12px}.navlinks a:hover{color:var(--accent)}
+.nav-cta{border:1px solid #4a6a8a;border-radius:999px;padding:7px 12px;color:var(--accent);font-size:12px}
+.hero{padding:74px 0 52px}.eyebrow{font:11px system-ui;letter-spacing:.18em;color:var(--accent);direction:ltr;text-align:right}
+h1{font-size:clamp(32px,5vw,52px);line-height:1.35;margin:10px 0 16px}.hero p{color:var(--muted);max-width:760px}
+.pills{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0}.pill{border:1px solid var(--accent);color:var(--accent);border-radius:999px;padding:4px 14px;font-size:12px}
+.cta{display:inline-block;background:var(--accent);color:#04182b;font-weight:800;border-radius:12px;padding:12px 26px;margin-left:10px}
+.section{padding:48px 0}.section.alt{background:#0d1d33;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+h2{font-size:clamp(24px,3.4vw,34px);margin:0 0 8px}.lead{color:var(--muted);margin:0 0 28px;max-width:780px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:16px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:22px}
+.card .num{font:700 12px system-ui;color:var(--accent);letter-spacing:.2em;direction:ltr;text-align:right}
+.card h3{margin:6px 0 8px;font-size:19px}.card p{color:var(--muted);font-size:14px;margin:0}
+.card ul{color:var(--muted);font-size:13px;padding-right:18px}.card li{margin:4px 0}
+.card:hover{border-color:var(--accent)}
+code{direction:ltr;display:inline-block;background:var(--panel2);border:1px solid var(--line);border-radius:6px;padding:0 7px;font-size:12px;color:var(--accent)}
+table{width:100%;border-collapse:collapse;font-size:14px}th,td{border:1px solid var(--line);padding:10px 14px;text-align:right}th{background:var(--panel2);color:var(--accent)}td{color:var(--muted)}
+footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:640px){.navlinks{display:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">پرش به محتوای اصلی</a>
+<div class="top"><span>Zand CE · Systems &amp; Infrastructure</span><b>zand-ce-roadmap-windows</b></div>
+<header class="header"><div class="wrap nav">
+<a class="brand" href="#top"><span class="mark">⊞</span><span>WINDOWS<small>اکوسیستم مایکروسافت</small></span></a>
+<nav class="navlinks"><a href="#roadmap">مسیر یادگیری</a><a href="#projects">پروژه‌های عملی</a><a href="#rules">قانون‌های کار</a><a href="#sources">منابع</a></nav>
+<a class="nav-cta" href="https://github.com/Shaiinarab/zand-ce-roadmap-windows">GitHub</a>
+</div></header>
+
+<main id="main">
+<section class="hero" id="top"><div class="wrap">
+<p class="eyebrow">MICROSOFT WINDOWS ECOSYSTEM ROADMAP</p>
+<h1>ویندوز را هم بشناس؛<br>ماشینی که سازمان‌ها<br>واقعاً رویش کار می‌کنند.</h1>
+<p>خواهرِ <a href="https://shaiinarab.github.io/zand-ce-roadmap-linux/">نقشه‌راه لینوکس</a> با همان سؤال و مدل مقابل: از نصب و نگهداری و PowerShell تا .NET و Visual Studio، WSL2، هویت و سیاست سازمانی، و اولین استقرار واقعی روی Azure. همه مراحل روی نسخه‌های ارزیابی و اشتراک رایگان دانشجویی؛ بدون وابستگی به مجوز پولی.</p>
+<div class="pills"><span class="pill">Windows &amp; Updates</span><span class="pill">PowerShell</span><span class="pill">Windows Firewall</span><span class="pill">.NET · Visual Studio</span><span class="pill">WSL2</span><span class="pill">Entra ID · Azure</span></div>
+<a class="cta" href="#roadmap">شروع مسیر</a>
+<a class="nav-cta" href="https://shaiinarab.github.io/zand-ce-hub/">بازگشت به هاب</a>
+</div></section>
+
+<section class="section" id="roadmap"><div class="wrap">
+<h2>مسیر یادگیری — هشت مرحله و یک پایانی</h2>
+<p class="lead">ویندوز دو جهان دارد: جهان خودش و جهان لینوکس داخلش. این مسیر هر دو را بلدت می‌کند و مرز بین‌شان را روشن.</p>
+<div class="grid">
+
+<article class="card"><p class="num">STAGE 00</p><h3>نقشه اکوسیستم</h3>
+<p>ویندوز، فروشگاه، حساب‌های مایکروسافت، Microsoft 365 و Azure؛ و مدل متفاوت مالکیت و به‌روزرسانی.</p>
+<ul><li>نقشه «کدام ابزار، مالک کدام کار»</li><li>تفاوت مدل مالکیت با لینوکس</li></ul>
+<p>خروجی: یک صفحه نقشه با تصمیم مستند.</p></article>
+
+<article class="card"><p class="num">STAGE 01</p><h3>نصب و نگهداری</h3>
+<p>نصب تمیز، editions، درایورها، و مدیریت Windows Update به‌جای جنگیدن با آن.</p>
+<ul><li>حساب استاندارد در برابر Admin</li><li>چک‌لیست نگهداری ماهانه</li></ul>
+<p>خروجی: VM ویندوز با snapshot و چک‌لیست.</p></article>
+
+<article class="card"><p class="num">STAGE 02</p><h3>PowerShell</h3>
+<p>اشیا به‌جای متن: pipeline و <code>Get-*</code>؛ اسکریپت‌نویسی واقعی روی ویندوز.</p>
+<ul><li>گزارش‌گیری سیستم فقط با اسکریپت</li><li>مدیریت فایل با اشیای ساخت‌یافته</li></ul>
+<p>خروجی: مجموعه اسکریپت گزارش سلامت سیستم.</p></article>
+
+<article class="card"><p class="num">STAGE 03</p><h3>شبکه ویندوز</h3>
+<p>آداپتور و DNS، فایروال ویندوز و پروفایل‌هایش، عیب‌یابی با <code>Test-NetConnection</code>.</p>
+<ul><li>فهرست پورت‌های باز و دلیل‌شان</li><li>خواندن رویدادهای فایروال</li></ul>
+<p>خروجی: حسابرسی فایروال یک ماشین نمونه.</p></article>
+
+<article class="card"><p class="num">STAGE 04</p><h3>توسعه روی ویندوز</h3>
+<p>Visual Studio و .NET SDK؛ اولین برنامه، خطایابی، و Git با جنگ همیشگی <code>CRLF</code>.</p>
+<ul><li>برنامه کنسولی/وبی کوچک در Git</li><li>README قابل اجرا روی ماشین تازه</li></ul>
+<p>خروجی: اولین برنامه .NET با تاریخچه تمیز.</p></article>
+
+<article class="card"><p class="num">STAGE 05</p><h3>WSL2 و دو جهان</h3>
+<p>WSL2 چیست و نیست؛ مرز فایل‌سیستم‌ها و انتخاب سمت درست برای هر کار.</p>
+<ul><li>جدول تصمیم WSL در برابر PowerShell</li><li>مثال واقعی از هر دو سمت</li></ul>
+<p>خروجی: راهنمای یک‌صفحه‌ای انتخاب محیط.</p></article>
+
+<article class="card"><p class="num">STAGE 06</p><h3>هویت و سیاست سازمانی</h3>
+<p>کاربر محلی، Microsoft Account و سطح سازمانی Entra ID و Group Policy؛ اصل کمترین دسترسی در هر سه.</p>
+<ul><li>مقایسه سه سطح هویت روی یک ماشین</li><li>Group Policy فقط روی VM</li></ul>
+<p>خروجی: مستند مقایسه با اثبات <code>gpresult</code>.</p></article>
+
+<article class="card"><p class="num">STAGE 07</p><h3>Azure در حد لمس واقعی</h3>
+<p>اشتراک رایگان دانشجویی، ساخت وب‌اپ ساده، و دیدن لاگ و هزینه؛ نه تئوری ابر.</p>
+<ul><li>وب‌اپ مستقرشده با هزینه ناچیز</li><li>هشدار هزینه فعال از روز اول</li></ul>
+<p>خروجی: اولین استقرار واقعی + گزارش هزینه.</p></article>
+
+<article class="card"><p class="num">CAPSTONE</p><h3>ایستگاه کاری دوگانه</h3>
+<p>ویندوز نگهداری‌شده، WSL2 تمیز، محیط توسعه قابل بازسازی روی ماشین تازه.</p>
+<ul><li>اسکریپت بازسازی کل ایستگاه</li><li>چک‌لیست امنیت یک‌صفحه‌ای</li></ul></article>
+
+</div></div></section>
+
+<section class="section alt" id="projects"><div class="wrap">
+<h2>پروژه‌های عملی</h2>
+<p class="lead">هر پروژه یک خروجی دارد که روی ماشین دیگری هم قابل بازبینی است.</p>
+<table>
+<tr><th>پروژه</th><th>چه می‌سازی</th><th>مهارت اثبات‌شده</th></tr>
+<tr><td>System Health Report</td><td>اسکریپت PowerShell گزارش سلامت یک‌جا</td><td>PowerShell، نگهداری</td></tr>
+<tr><td>Dev Station Setup</td><td>نصب خودکار Git، .NET و VS Code + WSL2</td><td>اتوماسیون نصب</td></tr>
+<tr><td>First Azure App</td><td>وب‌اپ .NET مستقر با لاگ و هشدار هزینه</td><td>Azure پایه</td></tr>
+<tr><td>Firewall Audit</td><td>فهرست قوانین ورودی فایروال با توضیح</td><td>شبکه ویندوز</td></tr>
+<tr><td>Identity Comparison</td><td>مقایسه سه سطح هویت روی سناریوی دانشجویی</td><td>هویت و سیاست</td></tr>
+</table>
+</div></section>
+
+<section class="section" id="rules"><div class="wrap">
+<h2>قانون‌های کار در این مسیر</h2>
+<div class="grid">
+<article class="card"><h3>Snapshot قبل از تغییر حساس</h3><p>رجیستری و Group Policy فقط روی VM با snapshot؛ ماشین اصلی بعد از یادگیری، نه قبلش، دست می‌خورد.</p></article>
+<article class="card"><h3>رایگان و مجاز</h3><p>Evaluation و Azure for Students مسیر رسمی‌اند. دور زدن لایسنس بیرون از این مسیر است و جایش در نقشه نیست.</p></article>
+<article class="card"><h3>هر ادعا با خروجی</h3><p>«سیاست اعمال شد» یعنی خروجی <code>gpresult</code> یا رویداد لاگ؛ نه این‌که «به نظر می‌رسد درست است».</p></article>
+<article class="card"><h3>دو جهان، یک ماشین</h3><p>هر کار را به سمت درستش بسپار — PowerShell یا WSL — و دلیل انتخاب را بنویس.</p></article>
+</div></div></section>
+
+<section class="section alt" id="sources"><div class="wrap">
+<h2>منابع</h2>
+<div class="grid">
+<article class="card"><h3>Microsoft Learn</h3><p>مستند رسمی و مسیرهای رایگان PowerShell، .NET و Azure؛ مرجع اول همه مراحل.</p></article>
+<article class="card"><h3>Azure for Students</h3><p>اعتبار رایگان با ایمیل دانشگاهی؛ قبل از هر تمرین ابری وضعیت اشتراک را بررسی کن.</p></article>
+<article class="card"><h3>Evaluation Center</h3><p>نسخه‌های ارزیابی رسمی ویندوز برای VM آزمایشگاهی، بدون هزینه و بدون دردسر.</p></article>
+<article class="card"><h3>PowerShell in a Month of Lunches</h3><p>سریع‌ترین مسیر عملی از صفر تا اسکریپت مؤثر؛ کتاب مکمل مرحله دوم.</p></article>
+</div></div></section>
+</main>
+
+<footer><div class="wrap">Zand CE · <a href="https://shaiinarab.github.io/zand-ce-hub/">هاب Zand CE</a> · <a href="https://github.com/Shaiinarab/zand-ce-roadmap-windows">مخزن در GitHub</a> · خواهر: <a href="https://shaiinarab.github.io/zand-ce-roadmap-linux/">Linux</a> · <a href="https://shaiinarab.github.io/zand-ce-event-bootcraft/">Bootcraft</a></div></footer>
+</body>
+</html>
