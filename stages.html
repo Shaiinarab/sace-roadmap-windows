@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#021632">
+<meta name="description" content="نقشه‌راه اکوسیستم مایکروسافت ویندوز در SACE؛ از نصب و نگهداری تا PowerShell، شبکه ویندوز، .NET و Visual Studio، WSL2، هویت و سیاست سازمانی و اولین تجربه Azure.">
+<meta property="og:title" content="Microsoft Windows Ecosystem Roadmap | SACE Systems & Infrastructure">
+<meta property="og:description" content="ویندوز را هم بشناس؛ از نگهداری و PowerShell تا .NET، WSL2 و Azure. هر ابزار، مالک کار درست خودش.">
+<meta property="og:url" content="https://shaiinarab.github.io/sace-roadmap-windows/">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://shaiinarab.github.io/sace-roadmap-windows/">
+<title>Microsoft Windows Ecosystem Roadmap | SACE Systems & Infrastructure — نقشهٔ مراحل</title>
+<style>
+:root{color-scheme:dark;--bg:#021632;--panel:#10233c;--panel2:#162e4e;--line:#234266;--text:#e8f1fa;--muted:#93a9c4;--accent:#4db8e8;--radius:20px}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:radial-gradient(ellipse at 82% 0%,#123a5c 0,transparent 34rem),radial-gradient(ellipse at 8% 30%,#1c1440 0,transparent 30rem),var(--bg);color:var(--text);font-family:Vazirmatn,"Noto Sans Arabic",Tahoma,system-ui,sans-serif;line-height:1.9}
+a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 36px));margin:auto}
+.skip{position:absolute;top:-3rem;right:1rem;background:var(--accent);color:#04182b;padding:8px 14px;border-radius:8px;z-index:20}.skip:focus{top:12px}
+.top{border-bottom:1px solid var(--line);font-size:11px;color:var(--muted);padding:8px 18px;display:flex;justify-content:space-between;gap:12px}.top b{color:var(--accent);letter-spacing:.1em;direction:ltr}
+.header{position:sticky;top:0;z-index:10;background:#021632EF;backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav{min-height:68px;display:flex;align-items:center;justify-content:space-between;gap:16px}.brand{display:flex;align-items:center;gap:12px;font-weight:900;direction:ltr;letter-spacing:.08em}
+.mark{width:38px;height:38px;border:1px solid var(--accent);border-radius:11px;display:grid;place-items:center;color:var(--accent);font-size:20px}
+.brand small{display:block;color:var(--muted);font-size:10px;font-weight:500;letter-spacing:0;text-align:right}
+.navlinks{display:flex;gap:20px;color:#b9cfe4;font-size:12px}.navlinks a:hover{color:var(--accent)}
+.nav-cta{border:1px solid #4a6a8a;border-radius:999px;padding:7px 12px;color:var(--accent);font-size:12px}
+.hero{padding:74px 0 52px}.eyebrow{font:11px system-ui;letter-spacing:.18em;color:var(--accent);direction:ltr;text-align:right}
+h1{font-size:clamp(32px,5vw,52px);line-height:1.35;margin:10px 0 16px}.hero p{color:var(--muted);max-width:760px}
+.pills{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0}.pill{border:1px solid var(--accent);color:var(--accent);border-radius:999px;padding:4px 14px;font-size:12px}
+.cta{display:inline-block;background:var(--accent);color:#04182b;font-weight:800;border-radius:12px;padding:12px 26px;margin-left:10px}
+.section{padding:48px 0}.section.alt{background:#0d1d33;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+h2{font-size:clamp(24px,3.4vw,34px);margin:0 0 8px}.lead{color:var(--muted);margin:0 0 28px;max-width:780px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:16px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:22px}
+.card .num{font:700 12px system-ui;color:var(--accent);letter-spacing:.2em;direction:ltr;text-align:right}
+.card h3{margin:6px 0 8px;font-size:19px}.card p{color:var(--muted);font-size:14px;margin:0}
+.card ul{color:var(--muted);font-size:13px;padding-right:18px}.card li{margin:4px 0}
+.card:hover{border-color:var(--accent)}
+code{direction:ltr;display:inline-block;background:var(--panel2);border:1px solid var(--line);border-radius:6px;padding:0 7px;font-size:12px;color:var(--accent)}
+table{width:100%;border-collapse:collapse;font-size:14px}th,td{border:1px solid var(--line);padding:10px 14px;text-align:right}th{background:var(--panel2);color:var(--accent)}td{color:var(--muted)}
+footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:640px){.navlinks{display:none}}
+</style>
+<link rel="stylesheet" href="./assets/sace-pathway.css"></head>
+<body>
+<a class="skip" href="#main">پرش به محتوای اصلی</a>
+<div class="top"><span>SACE · Systems &amp; Infrastructure</span><b>sace-roadmap-windows</b></div>
+<header class="header"><div class="wrap nav">
+<a class="brand" href="#top"><span class="mark">⊞</span><span>WINDOWS<small>اکوسیستم مایکروسافت</small></span></a>
+<nav class="navlinks"><a href="index.html">مسیر یادگیری</a><a href="index.html#projects">پروژه‌های عملی</a><a href="index.html#rules">قانون‌های کار</a><a href="index.html#sources">منابع</a></nav>
+<a class="nav-cta" href="https://github.com/Shaiinarab/sace-roadmap-windows">GitHub</a>
+</div></header>
+
+<nav class="sace-bar" aria-label="ناوبری مسیر"><a href="#start-here"><span class="n">01</span>شروع</a><a href="index.html"><span class="n">02</span>نقشه</a><a href="index.html#sace-diag"><span class="n">03</span>آزمون تشخیصی</a><a href="index.html#next-steps"><span class="n">04</span>ادامه</a><a href="index.html#sources"><span class="n">05</span>منابع</a></nav>
+<main id="main">
+<section class="hero" id="top"><div class="wrap">
+<p class="eyebrow">MICROSOFT WINDOWS ECOSYSTEM ROADMAP</p>
+<h1>ویندوز را هم بشناس؛<br>ماشینی که سازمان‌ها<br>واقعاً رویش کار می‌کنند.</h1>
+<p>خواهرِ <a href="https://shaiinarab.github.io/sace-roadmap-linux/">نقشه‌راه لینوکس</a> با همان سؤال و مدل مقابل: از نصب و نگهداری و PowerShell تا .NET و Visual Studio، WSL2، هویت و سیاست سازمانی، و اولین استقرار واقعی روی Azure. همه مراحل روی نسخه‌های ارزیابی و اشتراک رایگان دانشجویی؛ بدون وابستگی به مجوز پولی.</p>
+<div class="pills"><span class="pill">Windows &amp; Updates</span><span class="pill">PowerShell</span><span class="pill">Windows Firewall</span><span class="pill">.NET · Visual Studio</span><span class="pill">WSL2</span><span class="pill">Entra ID · Azure</span></div>
+<a class="cta" href="#roadmap">شروع مسیر</a>
+<a class="nav-cta" href="https://shaiinarab.github.io/sace-hub/">بازگشت به هاب</a>
+</div></section><section class="sace-start" id="start-here"><p class="sace-eyebrow">SACE START HERE</p><h2>قبل از شروع «ویندوز» — این‌ها را چک کن</h2><p class="sace-sub">این کارت نقطهٔ شروع صادقانهٔ مسیر است: اگر پیش‌نیازها را داری شروع کن، اگر نداری همین‌جا مسیر جایگزین را می‌بینی. بعد از آن هم یک آزمون تشخیصی پایین صفحه هست که جایت را دقیق می‌گوید.</p><ul class="sace-reqs"><li><b>یک ماشین ویندوزی یا VM</b><span>برای تمرین‌های امن اول VM؛ روی نصب واقعی فقط مشاهده و یادداشت.</span></li><li><b>آشنایی پایه با ویندوز</b><span>اگر هر روز از ویندوز استفاده می‌کنی کافی است؛ مرحلهٔ ۰ نقشهٔ اکوسیستم است.</span></li><li><b>اینترنت برای ابزار و مستندات</b><span>PowerShell و ابزارها رایگان‌اند؛ مایکروسافت مستندات رسمی رایگان دارد.</span></li><li><b>۸ گیگ رم برای WSL2</b><span>مرحلهٔ ۵ (WSL2) روی ماشین ضعیف‌تر هم با تنظیم حافظه کار می‌کند.</span></li></ul><div class="sace-meta"><span class="sace-tag">شروع: مبتدی</span><span class="sace-tag">۸ مرحله + پایانی</span><span class="sace-tag">تمرکز: PowerShell و WSL2</span><span class="sace-tag">بدون لایسنس پولی اضافه</span></div></section>
+
+<section class="section" id="roadmap"><div class="wrap">
+<h2>مسیر یادگیری — هشت مرحله و یک پایانی</h2>
+<p class="lead">ویندوز دو جهان دارد: جهان خودش و جهان لینوکس داخلش. این مسیر هر دو را بلدت می‌کند و مرز بین‌شان را روشن. سطح ورود هر مرحله مشخص است: مراحل صفر و یک مبتدی‌اند، دو تا چهار میانی، پنج تا هفت و پایانی پیشرفته.</p>
+<div class="grid">
+
+<article class="card"><p class="num">STAGE 00</p><h3>نقشه اکوسیستم <span class="pill">مبتدی</span></h3>
+<p>ویندوز، فروشگاه، حساب‌های مایکروسافت، Microsoft 365 و Azure؛ و مدل متفاوت مالکیت و به‌روزرسانی.</p>
+<ul><li>نقشه «کدام ابزار، مالک کدام کار»</li><li>تفاوت مدل مالکیت با لینوکس</li></ul>
+<p>خروجی: یک صفحه نقشه با تصمیم مستند.</p></article>
+
+<article class="card"><p class="num">STAGE 01</p><h3>نصب و نگهداری <span class="pill">مبتدی تا میانی</span></h3>
+<p>زنجیره بوت ویندوز: POST و UEFI، Windows Boot Manager و ترتیب بوت، دیسک GPT با ESP و پارتیشن Recovery، و WinRE؛ بازیابی بوت ویندوزی از رسانه نصب با <code>bootrec</code> و <code>bcdedit</code> برای تشخیص و بازگشت BCD خراب. نصب تمیز، editions، درایورها و مدیریت Windows Update هم این‌جاست. این مرحله ادغام رویداد سابق Bootcraft در سمت ویندوز است: هیچ نصب یا تغییر بوت‌لودری روی دستگاه شخصی، فقط VM یا دیسک آزمایشگاهی با مجوز و ناظر دوم.</p>
+<ul><li>نمودار boot chain ویندوز (POST تا Windows Boot Manager)</li><li>سناریوی خرابی BCD در VM و بازیابی با bootrec/bcdedit</li><li>حساب استاندارد در برابر Admin</li><li>چک‌لیست نگهداری ماهانه</li></ul>
+<p>خروجی: VM ویندوز سالم + نمودار boot chain + چک‌لیست نگهداری.</p></article>
+
+<article class="card"><p class="num">STAGE 02</p><h3>PowerShell <span class="pill">میانی</span></h3>
+<p>اشیا به‌جای متن: pipeline و <code>Get-*</code>؛ اسکریپت‌نویسی واقعی روی ویندوز.</p>
+<ul><li>گزارش‌گیری سیستم فقط با اسکریپت</li><li>مدیریت فایل با اشیای ساخت‌یافته</li></ul>
+<p>خروجی: مجموعه اسکریپت گزارش سلامت سیستم.</p></article>
+
+<article class="card"><p class="num">STAGE 03</p><h3>شبکه ویندوز <span class="pill">میانی</span></h3>
+<p>آداپتور و DNS، فایروال ویندوز و پروفایل‌هایش، عیب‌یابی با <code>Test-NetConnection</code>.</p>
+<ul><li>فهرست پورت‌های باز و دلیل‌شان</li><li>خواندن رویدادهای فایروال</li></ul>
+<p>خروجی: حسابرسی فایروال یک ماشین نمونه.</p></article>
+
+<article class="card"><p class="num">STAGE 04</p><h3>توسعه روی ویندوز <span class="pill">میانی</span></h3>
+<p>Visual Studio و .NET SDK؛ اولین برنامه، خطایابی، و Git با جنگ همیشگی <code>CRLF</code>.</p>
+<ul><li>برنامه کنسولی/وبی کوچک در Git</li><li>README قابل اجرا روی ماشین تازه</li></ul>
+<p>خروجی: اولین برنامه .NET با تاریخچه تمیز.</p></article>
+
+<article class="card"><p class="num">STAGE 05</p><h3>WSL2 و دو جهان <span class="pill">میانی تا پیشرفته</span></h3>
+<p>WSL2 چیست و نیست؛ مرز فایل‌سیستم‌ها و انتخاب سمت درست برای هر کار.</p>
+<ul><li>جدول تصمیم WSL در برابر PowerShell</li><li>مثال واقعی از هر دو سمت</li></ul>
+<p>خروجی: راهنمای یک‌صفحه‌ای انتخاب محیط.</p></article>
+
+<article class="card"><p class="num">STAGE 06</p><h3>هویت و سیاست سازمانی <span class="pill">پیشرفته</span></h3>
+<p>کاربر محلی، Microsoft Account و سطح سازمانی Entra ID و Group Policy؛ اصل کمترین دسترسی در هر سه.</p>
+<ul><li>مقایسه سه سطح هویت روی یک ماشین</li><li>Group Policy فقط روی VM</li></ul>
+<p>خروجی: مستند مقایسه با اثبات <code>gpresult</code>.</p></article>
+
+<article class="card"><p class="num">STAGE 07</p><h3>Azure در حد لمس واقعی <span class="pill">پیشرفته</span></h3>
+<p>اشتراک رایگان دانشجویی، ساخت وب‌اپ ساده، و دیدن لاگ و هزینه؛ نه تئوری ابر.</p>
+<ul><li>وب‌اپ مستقرشده با هزینه ناچیز</li><li>هشدار هزینه فعال از روز اول</li></ul>
+<p>خروجی: اولین استقرار واقعی + گزارش هزینه.</p></article>
+
+<article class="card"><p class="num">CAPSTONE</p><h3>ایستگاه کاری دوگانه</h3>
+<p>ویندوز نگهداری‌شده، WSL2 تمیز، محیط توسعه قابل بازسازی روی ماشین تازه.</p>
+<ul><li>اسکریپت بازسازی کل ایستگاه</li><li>چک‌لیست امنیت یک‌صفحه‌ای</li></ul></article>
+
+</div></div></section><p class="muted" style="margin:2rem 0"><a href="index.html">← برگشت به صفحهٔ اصلی مسیر</a> · <a href="index.html#sace-diag">آزمون تشخیصی</a> · <a href="index.html#next-steps">ادامهٔ مسیر</a></p></main>
+
+<footer><div class="wrap">SACE · <a href="https://shaiinarab.github.io/sace-hub/">هاب SACE</a> · <a href="https://github.com/Shaiinarab/sace-roadmap-windows">مخزن در GitHub</a> · خواهرها: <a href="https://shaiinarab.github.io/sace-roadmap-linux/">Linux</a>، <a href="https://shaiinarab.github.io/sace-roadmap-networking/">Networking</a>، <a href="https://shaiinarab.github.io/sace-roadmap-special-ops/">Special Ops</a></div></footer>
+<script>window.SACE_DIAG={"title": "آزمون تشخیصی مسیر — اول جایت را پیدا کن، بعد شروع کن", "intro": "به هر مرحله‌ای که بلد نیستی صادقانه «نمی‌دانم» بزن. نتیجه می‌گوید: تازه شروع می‌کنی، وسط مسیری، در آخرین ایستگاهی، یا روی یک مفهوم مشخص گیر کرده‌ای — و دقیقاً همان مفهوم کجاست.", "stages": [{"num": "00", "title": "نقشه اکوسیستم", "qs": [{"q": "«اکوسیستم ویندوز» شامل کدام لایه‌ها می‌شود؟", "opts": ["فقط دسکتاپ", "سیستم‌عامل، هویت، ابزار توسعه، ابر Azure و خط‌فرمان", "فقط آفیس", "فقط اجرای بازی"], "a": 1, "concept": "لایه‌های اکوسیستم ویندوز"}, {"q": "WSL2 چه چیزی است؟", "opts": ["یک بازی شبیه‌سازی", "زیرسیستم لینوکس روی ویندوز با کرنل واقعی لینوکس", "ماشین مجازی کامل ویندوز", "آنتی‌ویروس جدید"], "a": 1, "concept": "تعریف WSL2"}]}, {"num": "01", "title": "نصب، بوت و نگهداری", "qs": [{"q": "WinRE چیست و کی به کار می‌آید؟", "opts": ["ابزار نصب درایور", "محیط بازیابی ویندوز هنگام خرابی بوت یا سیستم", "بازی پیش‌فرض ویندوز", "آپدیت‌کنندهٔ آفیس"], "a": 1, "concept": "نقش WinRE در بازیابی"}, {"q": "قبل از هر تغییر حساس روی بوت، اولین کار چیست؟", "opts": ["حذف پارتیشن بازیابی", "گرفتن snapshot/backup و شناختن دیسک درست", "فرمت کردن درایو", "غیرفعال کردن آنتی‌ویروس"], "a": 1, "concept": "backup قبل از تغییر بوت"}]}, {"num": "02", "title": "PowerShell", "qs": [{"q": "در PowerShell تفاوت اصلی cmdlet با دستورات قدیمی DOS چیست؟", "opts": ["هیچ تفاوتی نیست", "PowerShell شیء (object) برمی‌گرداند، نه متن خام", "DOS سریع‌تر است", "cmdletها فقط روی سرورند"], "a": 1, "concept": "شیءگرایی خروجی PowerShell"}, {"q": "برای فهرست فایل‌های یک پوشه کدام درست است؟", "opts": ["dir همیشه سخت است", "Get-ChildItem", "files -list", "ls --all ویندوزی"], "a": 1, "concept": "Get-ChildItem و cmdletها"}]}, {"num": "03", "title": "شبکه ویندوز", "qs": [{"q": "`ipconfig /all` چه چیزی نشان می‌دهد؟", "opts": ["همهٔ IPهای اینترنت", "تنظیمات کامل شبکهٔ هر کارت: IP، ماسک، گیت‌وی، DNS", "سرعت دانلود", "فایروال ویندوز"], "a": 1, "concept": "ipconfig /all"}, {"q": "DNS در ویندوز چه نقشی دارد؟", "opts": ["رمزنگاری ترافیک", "تبدیل نام دامنه به IP برای برنامه‌ها", "فایروال است", "سرور فایل است"], "a": 1, "concept": "نقش DNS"}]}, {"num": "04", "title": "توسعه روی ویندوز", "qs": [{"q": "چرا مسیرهای طولانی (long paths) در ویندوز دردسرند؟", "opts": ["ویندوز فایل بلند دوست ندارد", "محدودیت ۲۶۰ کاراکتری MAX_PATH مسیرهای عمیق پروژه را می‌شکند", "اینترنت کند می‌شود", "Git کار نمی‌کند"], "a": 1, "concept": "محدودیت MAX_PATH"}, {"q": "برای توسعهٔ مدرن روی ویندوز، WSL2 یا ابزار نیتیو؟", "opts": ["همیشه فقط نیتیو", "ابزار لینوکسی و اسکریپت‌ها در WSL2 روان‌ترند؛ انتخاب آگاهانه لازم است", "WSL2 برای توسعه نیست", "هر دو ممنوع‌اند"], "a": 2, "concept": "انتخاب محیط توسعه در ویندوز"}]}, {"num": "05", "title": "WSL2 و دو جهان", "qs": [{"q": "فایل‌های لینوکسی (WSL) را از ویندوز کجا باز نکنیم؟", "opts": ["از مسیر ‎\\\\wsl$‎ مشاهده‌ای", "از داخل مسیر لینوکسی با برنامهٔ ویندوزی (مشکل مجوز و عملکرد)", "همیشه در هر جا", "فقط روی دسکتاپ"], "a": 1, "concept": "دسترسی دوطرفهٔ فایل در WSL2"}, {"q": "برای دیدن درایو C از داخل WSL2 مسیر چیست؟", "opts": ["C:\\\\unix", "/mnt/c", "/windows/c", "./c-drive"], "a": 1, "concept": "مسیر ‎/mnt/c‎ در WSL2"}]}, {"num": "06", "title": "هویت و سیاست سازمانی", "qs": [{"q": "«کمترین دسترسی» (least privilege) یعنی چه؟", "opts": ["همه ادمین باشند", "هر حساب فقط دسترسی لازم برای کارش را داشته باشد", "هیچ‌کس رمز نداشته باشد", "همه رمزها یکی باشد"], "a": 1, "concept": "اصل least privilege در هویت"}, {"q": "Group Policy برای چیست؟", "opts": ["بازی گروهی", "اعمال تنظیمات و محدودیت یکدست روی تعداد زیادی ماشین", "سرعت بوت", "نصب بازی"], "a": 1, "concept": "Group Policy"}]}, {"num": "07", "title": "Azure در حد لمس واقعی", "qs": [{"q": "ماشین مجازی Azure چه فرقی با VM روی لپ‌تاپ تو دارد؟", "opts": ["هیچ فرقی ندارد", "روی سخت‌افزار مایکروسافت است، با شبکه و صورت‌حساب ابری مصرفی", "Azure رایگان دائمی است", "نیاز به اینترنت ندارد"], "a": 1, "concept": "ماهیت VM ابری و هزینهٔ مصرفی"}, {"q": "قبل از ساخت هر منبع ابری اولین چک چیست؟", "opts": ["ساخت همه‌چیز و بعد دیدن قبض", "محدودهٔ هزینه و سقف مصرف (budget) و region درست", "خاموش کردن امنیت", "فقط یک ریجن"], "a": 1, "concept": "کنترل هزینه در ابر"}]}, {"num": "CAP", "title": "ایستگاه کاری دوگانه", "qs": [{"q": "هدف پایانیِ «ایستگاه کاری دوگانه» چیست؟", "opts": ["فقط نصب دو سیستم‌عامل", "یک ماشین که ویندوز و لینوکس (WSL2/VM) را تمیز کنار هم برای کار واقعی نگه دارد", "دو مانیتور", "فروش لپ‌تاپ"], "a": 1, "concept": "هدف پایانیِ مسیر ویندوز"}]}], "nextLinks": [{"t": "لینوکس واقعی کنار ویندوز", "href": "https://shaiinarab.github.io/sace-roadmap-linux/", "d": "WSL2 کافی نبود؟ ماشین لینوکسی واقعی با مسیر لینوکس SACE."}, {"t": "اتوماسیون با PowerShell در کار", "href": "https://shaiinarab.github.io/sace-roadmap-windows/#roadmap", "d": "اسکریپت‌های نگهداری و گزارش‌گیری سازمانی با پایتون و PowerShell."}, {"t": "ابر و Azure برای تیم", "href": "https://shaiinarab.github.io/sace-roadmap-windows/#roadmap", "d": "سرویس روی Azure؛ بدون سورپرایز قبض با budget درست."}, {"t": "کارگاه: امنیت شخصی و حریم خصوصی", "href": "https://shaiinarab.github.io/sace-hub/programs/", "d": "مرور تنظیمات حساب، رمزها و ردپای دیجیتال روی ویندوز."}]};</script><script src="./assets/sace-diag.js"></script></body>
+</html>
