@@ -10,7 +10,7 @@ verified: 2026-12-11
 
 # Microsoft Windows Ecosystem Roadmap | SACE Systems & Infrastructure — agent instructions
 
-Repo `sace-roadmap-windows` (folder `roadmaps/windows-roadmap/`, independent git clone — the Uni
+Repo `sace-roadmap-windows` (folder `association/roadmaps/windows-roadmap/`, independent git clone — the Uni
 workspace is not one repo, so there is no workspace-level undo here).
 
 ## Read first (pointers, do not rediscover)
