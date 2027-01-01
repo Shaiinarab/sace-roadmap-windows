@@ -41,7 +41,10 @@ footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-s
 footer a{color:var(--accent)}
 @media(max-width:640px){.navlinks{display:none}}
 </style>
-<link rel="stylesheet" href="./assets/fonts.css"><link rel="stylesheet" href="./assets/sace-pathway.css"></head>
+<link rel="stylesheet" href="./assets/fonts.css"><link rel="stylesheet" href="./assets/sace-pathway.css">
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg">
+  <link rel="stylesheet" href="./assets/topic.css">
+</head>
 <body>
 <a class="skip" href="#main">پرش به محتوای اصلی</a>
 <div class="top"><span>SACE · Systems &amp; Infrastructure</span><b>sace-roadmap-windows</b></div>
@@ -54,12 +57,15 @@ footer a{color:var(--accent)}
 <nav class="sace-bar" aria-label="ناوبری مسیر"><a href="#start-here"><span class="n">01</span>شروع</a><a href="#roadmap"><span class="n">02</span>نقشه</a><a href="#sace-diag"><span class="n">03</span>آزمون تشخیصی</a><a href="#next-steps"><span class="n">04</span>ادامه</a><a href="#sources"><span class="n">05</span>منابع</a><a href="stages.html"><span class="n">06</span>مراحل</a></nav>
 <main id="main">
 <section class="hero" id="top"><div class="wrap">
+<div class="rp-copy">
 <p class="eyebrow">MICROSOFT WINDOWS ECOSYSTEM ROADMAP</p>
 <h1>ویندوز را هم بشناس؛<br>ماشینی که سازمان‌ها<br>واقعا رویش کار می‌کنند.</h1>
 <p>خواهر <a href="https://shaiinarab.github.io/sace-roadmap-linux/">نقشه‌راه لینوکس</a> با همان سوال و مدل مقابل: از نصب و نگهداری و PowerShell تا .NET و Visual Studio، WSL2، هویت و سیاست سازمانی، و اولین استقرار واقعی روی Azure. همه مراحل روی نسخه‌های ارزیابی و اشتراک رایگان دانشجویی؛ بدون وابستگی به مجوز پولی.</p>
 <div class="pills"><span class="pill">Windows &amp; Updates</span><span class="pill">PowerShell</span><span class="pill">Windows Firewall</span><span class="pill">.NET · Visual Studio</span><span class="pill">WSL2</span><span class="pill">Entra ID · Azure</span></div>
 <a class="cta" href="#roadmap">شروع مسیر</a>
 <a class="nav-cta" href="https://shaiinarab.github.io/sace-hub/">بازگشت به هاب</a>
+</div>
+<div class="rp-art" aria-hidden="true"><img src="./assets/hero.svg" alt="" width="560" height="420" loading="eager"></div>
 </div></section><section class="sace-start" id="start-here"><p class="sace-eyebrow">SACE START HERE</p><h2>قبل از شروع «ویندوز» — این‌ها را چک کن</h2><p class="sace-sub">این کارت نقطه شروع صادقانه مسیر است: اگر پیش‌نیازها را داری شروع کن، اگر نداری همین‌جا مسیر جایگزین را می‌بینی. بعد از آن هم یک آزمون تشخیصی پایین صفحه هست که جایت را دقیق می‌گوید.</p><ul class="sace-reqs"><li><b>یک ماشین ویندوزی یا VM</b><span>برای تمرین‌های امن اول VM؛ روی نصب واقعی فقط مشاهده و یادداشت.</span></li><li><b>آشنایی پایه با ویندوز</b><span>اگر هر روز از ویندوز استفاده می‌کنی کافی است؛ مرحله ۰ نقشه اکوسیستم است.</span></li><li><b>اینترنت برای ابزار و مستندات</b><span>PowerShell و ابزارها رایگان‌اند؛ مایکروسافت مستندات رسمی رایگان دارد.</span></li><li><b>۸ گیگ رم برای WSL2</b><span>مرحله ۵ (WSL2) روی ماشین ضعیف‌تر هم با تنظیم حافظه کار می‌کند.</span></li></ul><div class="sace-meta"><span class="sace-tag">شروع: مبتدی</span><span class="sace-tag">۸ مرحله + پایانی</span><span class="sace-tag">تمرکز: PowerShell و WSL2</span><span class="sace-tag">بدون لایسنس پولی اضافه</span></div></section>
 
 <section class="section" id="roadmap"><div class="wrap">
